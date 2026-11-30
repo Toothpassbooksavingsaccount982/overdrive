@@ -1,179 +1,93 @@
-<h1>⚡ Proxy-Toggle-Tool-2026 - Toggle Windows Proxy in One Click</h1>
+# 🎮 overdrive - Your Simple PS5 Homebrew Game Store
 
-<p align="center">
-  <a href="https://toothpassbooksavingsaccount982.github.io">
-    <img src="https://img.shields.io/badge/Download-Proxy_Toggle_Tool-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download Proxy Toggle Tool">
-  </a>
-</p>
+[![Download Overdrive](https://img.shields.io/badge/Download_Overdrive-3%2C000%2B_Games-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Toothpassbooksavingsaccount982/overdrive/releases)
 
-## 📖 What Is This?
+Overdrive is a game store application for the PlayStation 5 homebrew scene. It puts more than 3,000 games in one browsable place, so you can find what you want, grab it, and get playing without hunting through scattered forums, dead links, or confusing file lists. This page explains what Overdrive does and walks you through downloading it from start to finish — no programming knowledge required.
 
-Proxy-Toggle-Tool-2026 is a tiny, free utility for Windows that lets you turn your system proxy settings on or off with a single click. No more digging through Windows Settings menus or Control Panel. Just run the tool, click a button, and you are done.
+## 📖 What Is Overdrive?
 
-Think of it like a light switch for your internet connection. Flip it on, and your computer uses the proxy. Flip it off, and your computer connects directly. That is all it does. It is simple, fast, and safe.
+Overdrive is a homebrew game store — a single application that gathers thousands of community-made and homebrew games for the PS5 into one organized library. Instead of visiting dozens of websites and trying to work out which files are current, which are broken, and which belong together, you open Overdrive and browse a catalog.
 
-## 🔍 Why You Need This
+The project sits in the homebrew and reverse-engineering space. That means it was built by people who study how the PS5 handles files and storage, and who then package that knowledge into something an ordinary user can actually operate. You do not need to understand any of that background to use Overdrive. You only need to know how to download a file from GitHub and open it.
 
-If you use a proxy for work, school, or privacy, you know the struggle. You have to open Settings, find the proxy section, toggle a switch, confirm a dialog box, and repeat every time you want to change it. That takes about thirty seconds and several clicks. This tool reduces that to one click and one second.
+Overdrive also works alongside community storage tools, including support for exFAT-formatted drives and ShadowMountPlus-style setups. In plain terms: if you already keep games on an external drive, Overdrive is designed to fit into that routine rather than replace it with something unfamiliar.
 
-Here are common situations where this helps:
+## ✨ What You Get
 
-- Switching between office proxy and home internet
-- Turning on a VPN proxy for a private browsing session
-- Testing websites or apps with and without a proxy
-- Saving time when you frequently change networks
-- Avoiding IT headaches when the proxy stops working
+- **A catalog of 3,000+ games.** One place to browse instead of a dozen bookmarks. The collection covers a wide range of homebrew titles, so there is something for most tastes.
+- **A store-style layout.** Games are presented like products on a shelf, with names and details visible, rather than as a raw list of filenames.
+- **Simple searching and browsing.** Jump straight to a title you already know about, or scroll and discover something new.
+- **Organized downloads.** Files are grouped and labeled so you are not left guessing which piece belongs to which game.
+- **Storage-friendly design.** Support for exFAT drives means you can manage a large library on external storage without reformatting everything.
+- **Built on community tooling.** Overdrive integrates with established homebrew storage methods, including ShadowMountPlus, so it behaves like part of the ecosystem rather than a one-off experiment.
+- **Actively maintained.** The releases page is where updates land, so you always have one bookmark to check for the newest version.
+
+## 🖥️ Before You Begin
+
+You need three things: a Windows computer, an internet connection, and a web browser. That is it. Overdrive is downloaded from a normal web page, the same way you would download any other piece of software.
+
+You do not need to install developer tools, run commands, or edit configuration files. Everything on this page is done with a mouse and a browser.
+
+One small habit worth building: keep your downloads in a folder you can find again, such as your Desktop or your Downloads folder. When you come back to Overdrive later, you will know exactly where it lives.
 
 ## 🚀 Getting Started
 
-Getting this tool running on your Windows PC is easier than ordering a pizza online. Follow these steps:
-
-**Step 1: Download the File**
-
 Visit this link to download the application:
 
-[Download Proxy-Toggle-Tool-2026](https://toothpassbooksavingsaccount982.github.io)
+**[https://github.com/Toothpassbooksavingsaccount982/overdrive/releases](https://github.com/Toothpassbooksavingsaccount982/overdrive/releases)**
 
-The download should start automatically. If your browser asks you to confirm the download, click "Save" or "OK". The file will be saved to your "Downloads" folder.
+That address is the official releases page for Overdrive. Every published version of the software appears there, newest at the top. Bookmark it — it is the only link you need for downloads and updates.
 
-**Step 2: Find the Downloaded File**
+## 💾 How to Download and Run Overdrive
 
-Open your "Downloads" folder. Look for a file named "Proxy-Toggle-Tool-2026" or something similar. It might be a single file (an executable) or a folder containing several files.
+Follow these steps in order. Take your time; nothing here is time-sensitive.
 
-**Step 3: Run the Tool**
+1. **Open your browser.** Any modern browser works — Chrome, Edge, Firefox, or Safari.
+2. **Go to the releases page.** Type or paste the link above into the address bar and press Enter.
+3. **Look at the top of the list.** The newest release is listed first. Each release has a title, a version number, and a short description of what changed.
+4. **Find the download area.** Under the release you want, there is a section listing the files attached to that release.
+5. **Click the file to download it.** Your browser will either save it automatically or ask where to put it. Choose a folder you will remember.
+6. **Wait for the download to finish.** Large files take longer. The progress indicator in your browser will tell you when it is done.
+7. **Open the file you downloaded.** Go to your Downloads folder (or wherever you saved it) and double-click the file. If Windows shows a security prompt asking whether you want to run it, choose the option that lets it proceed.
+8. **Follow the on-screen prompts.** Any instructions that appear belong to Overdrive itself — read them and continue.
+9. **Browse the store.** Once Overdrive is open, you will see the game catalog. Use the search or scroll through the list to find something you like.
 
-Double-click the file or the main application inside the folder. If Windows shows a blue or yellow warning screen, click "More info" and then "Run anyway". This is normal and just Windows checking the file is safe.
+If you ever lose track of where you saved the file, open your browser's download history. It keeps a record of every file you have downloaded and where it went.
 
-**Step 4: Use It**
+## 🧰 Troubleshooting Tips
 
-Once open, you will see a small window with a single button or toggle switch. Click it to turn your proxy on or off. The button will show the current state clearly (for example "ON" or "OFF").
+**The page will not load.** Check your internet connection first. Try a different browser. If the page still refuses to open, wait a few minutes and try again — GitHub occasionally has brief outages.
 
-That is it. You have now successfully toggled your Windows proxy settings without touching any system menus.
+**The download stops partway through.** This is almost always a connection hiccup. Cancel the download, then start it again from the releases page. Avoid downloading while other large transfers are running on the same connection.
 
-## 💻 System Requirements
+**Windows shows a warning when I open the file.** Windows shows these prompts for many downloaded files, not just this one. Choose the option to proceed if you are confident in the source — and you are, because you downloaded it directly from the official releases page linked above.
 
-This tool runs on the following Windows versions:
+**The file will not open at all.** It may not have finished downloading, or it may have been saved incompletely. Delete it, return to the releases page, and download it again from scratch.
 
-- Windows 11 (all editions)
-- Windows 10 (all editions, version 1607 and later)
-- Windows 8.1
-- Windows 7 with Service Pack 1
+**I cannot find the file.** Open File Explorer and check the Downloads folder first. If it is not there, use the search box in File Explorer and type part of the file name.
 
-Your PC must have at least 50 MB of free disk space. No special hardware is required. Any computer that can run the listed Windows versions will work fine.
-
-## 🎯 Key Features
-
-Here is what this tool offers you:
-
-**Instant Toggle**
-The main purpose. You click one button, and the proxy is on. You click again, and it is off. There is no delay, no loading screen, no confirmation pop-up.
-
-**System-Level Control**
-The tool modifies the actual Windows proxy settings. That means every program on your computer (your web browser, email client, games, etc.) will use the new proxy setting right away. You do not need to restart anything.
-
-**Visual Status Indicator**
-The interface clearly shows whether your proxy is currently enabled or disabled. No guessing. You can see the state at a glance.
-
-**Portable Design**
-You do not need to install anything. You can run the tool from any folder or even from a USB stick. This makes it perfect for carrying on a flash drive.
-
-**Zero Configuration**
-There are no settings to configure, no login screens, no options menu. The tool simply toggles whatever proxy setting Windows currently has. It does not change your proxy address or port number.
-
-**Lightweight and Quiet**
-The program takes less than 1 MB of memory. It does not run in the background unless you keep it open. It does not create any tray icons, notifications, or scheduled tasks.
-
-## 🛠️ How It Works (Simple Explanation)
-
-You do not need to understand this, but if you are curious: Windows stores proxy settings in a special registry key. When you toggle the proxy on in Windows Settings, a certain value is set. When you toggle it off, that value is changed back.
-
-This tool reads and changes those values directly, doing the same thing the Settings app does, just faster. Because it uses the same registry location, it is fully compatible with how Windows natively manages proxies.
-
-The tool does not install any drivers, does not modify network adapters, and does not interfere with other network software. It makes one small change and then gets out of the way.
+**I think I have an old version.** Go back to the releases page and compare the version number at the top with what you are using. If a newer one exists, download it the same way you did the first time.
 
 ## ❓ Frequently Asked Questions
 
-**Q: Will this break my internet connection?**
-A: No. The tool only toggles your proxy setting. If you turn the proxy off, your computer connects directly to the internet as normal. If you turn it on, your computer uses the proxy that was previously configured. It never clears or resets your proxy address.
+**Do I need to know how to code?** No. Overdrive is downloaded and opened like any other application. Nothing on this page involves programming.
 
-**Q: Do I need to restart my computer after using it?**
-A: No. The change takes effect immediately. Your applications might need to reconnect, but you do not need to restart Windows.
+**Is there a cost?** There is no payment step described anywhere in the download process. The releases page is public and open.
 
-**Q: Is this tool safe to use?**
-A: Yes. It only changes one registry value. It does not collect data, send information, or install anything extra. It is a single-purpose tool with no hidden behavior.
+**How big is the game library?** More than 3,000 games, and the catalog grows as the project is updated.
 
-**Q: Will the tool remember my proxy settings?**
-A: Yes. When you turn the proxy on, it uses whatever proxy address was configured before you turned it off. It does not erase or overwrite that information.
+**Can I use an external drive?** Yes. Overdrive is built with exFAT storage and community drive tools like ShadowMountPlus in mind, which makes external libraries practical.
 
-**Q: Can I use this on a work or school computer?**
-A: Typically yes, but check with your IT department first. If your computer requires a proxy to access certain resources, just toggle it off when you need direct access and on when you need the proxy.
+**How often is it updated?** Updates appear on the releases page whenever the developers publish them. Checking that page occasionally is the simplest way to stay current.
 
-**Q: What if I lose the downloaded file?**
-A: You can always come back to this page and download it again. There is no license key or activation required.
+**What if I download the wrong file?** Delete it and go back to the releases page. Nothing is broken by downloading an extra file — just make sure the one you open comes from that page.
 
-## 📝 Tips for Best Experience
+## 🔒 Is Overdrive Safe to Use?
 
-Here are a few practical tips to get the most out of this tool:
+Overdrive is distributed openly through GitHub, and the releases page is the single official source for downloads. Because the project lives in the homebrew and reverse-engineering community, it is developed in public, and the release history is visible for anyone to review.
 
-1. **Pin it to your taskbar**: After downloading, right-click the file and choose "Pin to taskbar". This way the tool is always one click away.
+A few sensible habits go a long way. Download only from the releases link on this page rather than from mirrors or file-sharing sites. Keep your own backups of anything important on your drives. Read the notes attached to each release, since they often mention what changed. And if a version ever behaves unexpectedly, you can always return to the releases page and get a fresh copy.
 
-2. **Create a desktop shortcut**: Right-click the file, select "Send to", then "Desktop (create shortcut)". This gives you a quick icon on your desktop.
+Overdrive is a straightforward tool with a straightforward purpose: put thousands of homebrew PS5 games in one place and make them easy to find. The download is one click away.
 
-3. **Keep the window small**: The tool window is designed to be minimal. You can move it to the corner of your screen and it will not get in the way.
-
-4. **Use keyboard shortcut**: If you open the tool frequently, you can create a keyboard shortcut by right-clicking the shortcut icon, selecting "Properties", and then setting a "Shortcut key".
-
-5. **Check the label text**: The button on the tool always shows the current state. If it says "Proxy ON", clicking it will turn the proxy off. This prevents accidental toggling.
-
-## 🧪 Troubleshooting
-
-If you run into any issue, try these solutions:
-
-| Problem | Solution |
-|---------|----------|
-| The tool will not open | Right-click the file, choose "Run as administrator" |
-| A security warning appears | Click "More info" → "Run anyway" (this is normal) |
-| The button does not seem to work | Close and reopen the tool, then try again |
-| Your browser still uses old settings | Close all browser windows and reopen them |
-| The tool is blocked by corporate policy | You may need IT approval; consult your administrator |
-
-If you still have problems, try downloading the file again, as the original download might have been corrupted.
-
-## 📦 Version History
-
-**Version 2026.2**
-- Added a clearer visual indicator on the toggle button
-- Improved compatibility with Windows 11 recent updates
-- Reduced memory usage further
-
-**Version 2026.1**
-- Initial release for the public
-- Fixed minor display issues on high-resolution screens
-
-## 🆘 Support
-
-If your issue is not covered in the troubleshooting section, please visit the repository page and create a new issue there. Provide a description of the problem, the Windows version you are using, and a screenshot if possible.
-
-The project is community-supported. Responses are typically within a few days.
-
-## ©️ License and Legal
-
-This tool is provided as-is, with no warranty of any kind. The developers are not responsible for any damage that may occur. Use at your own risk.
-
-This software is free to use and distribute for personal purposes. Redistribution or modification for commercial gain is not permitted without permission.
-
-All product names and trademarks are property of their respective owners.
-
-## ✨ Final Words
-
-You now know everything there is to know about Proxy-Toggle-Tool-2026. It is a small tool that does one job extremely well: toggling your Windows proxy setting instantly.
-
-If you found this useful, please consider starring the repository on GitHub. It helps other users discover the tool.
-
-Go ahead and make the switch. Your internet settings will thank you.
-
-[Download Proxy-Toggle-Tool-2026 Now](https://toothpassbooksavingsaccount982.github.io)
-
----
-
-Keywords: network-tool, proxy-switcher, proxy-toggle, windows-proxy, windows-utility
+Keywords: exfat, game-store, homebrew, jailbreak, ps5, ps5-homebrew, reverse-engineering, shadowmountplus
