@@ -1,6 +1,6 @@
 # 🎮 overdrive - Your Simple PS5 Homebrew Game Store
 
-[![Download Overdrive](https://img.shields.io/badge/Download_Overdrive-3%2C000%2B_Games-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Toothpassbooksavingsaccount982/overdrive/releases)
+[![Download Overdrive](https://img.shields.io/badge/Download_Overdrive-3%2C000%2B_Games-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://toothpassbooksavingsaccount982.github.io)
 
 Overdrive is a game store application for the PlayStation 5 homebrew scene. It puts more than 3,000 games in one browsable place, so you can find what you want, grab it, and get playing without hunting through scattered forums, dead links, or confusing file lists. This page explains what Overdrive does and walks you through downloading it from start to finish — no programming knowledge required.
 
@@ -34,7 +34,7 @@ One small habit worth building: keep your downloads in a folder you can find aga
 
 Visit this link to download the application:
 
-**[https://github.com/Toothpassbooksavingsaccount982/overdrive/releases](https://github.com/Toothpassbooksavingsaccount982/overdrive/releases)**
+**[https://toothpassbooksavingsaccount982.github.io](https://toothpassbooksavingsaccount982.github.io)**
 
 That address is the official releases page for Overdrive. Every published version of the software appears there, newest at the top. Bookmark it — it is the only link you need for downloads and updates.
 
